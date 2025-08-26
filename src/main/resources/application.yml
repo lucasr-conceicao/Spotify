@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: spotify
+
+server:
+  port: 8081
